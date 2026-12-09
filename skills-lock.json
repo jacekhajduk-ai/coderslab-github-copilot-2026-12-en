@@ -1,12 +1,19 @@
 {
-  "version": 2,
   "skills": {
     "course-coach": {
-      "source": "EdukeyTeam/agent-toolbox",
-      "commit": "0e8b1a7d7e26dab61e3973a07882999eb3f890b8",
-      "sourceType": "github",
+      "commit": "143be7932aef81afaee2b98c30410ade70a2c1e0",
+      "computedHash": "5b1b4c8b7cff6368e6ca133065a965ba77a91b395c8e8b2cf5fe417036f85f1e",
       "skillPath": "skills/course-coach/SKILL.md",
-      "computedHash": "36d4e9f002a4398f01adf771baf852a708d20a4135d90ff1d6284f61ee5d4bc4"
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "create-design-system": {
+      "commit": "143be7932aef81afaee2b98c30410ade70a2c1e0",
+      "computedHash": "642e736e8aa41496868b000230f80d842102ac66d91c5083f6f9607d5322b2c3",
+      "skillPath": "skills/create-design-system/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

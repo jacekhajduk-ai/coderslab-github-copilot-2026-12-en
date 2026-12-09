@@ -35,3 +35,6 @@ playwright/.cache/
 **/target/
 *.class
 /.idea
+
+# Agent skills installed from skills-lock.json (restore with: npx skills install)
+.agents/skills/
