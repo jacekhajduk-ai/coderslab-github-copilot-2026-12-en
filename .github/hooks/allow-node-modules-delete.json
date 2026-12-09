@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "permissionRequest": [
+      {
+        "type": "command",
+        "matcher": "bash|powershell",
+        "command": "node .github/hooks/scripts/allow-node-modules-delete.mjs",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}
